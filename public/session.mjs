@@ -1,7 +1,7 @@
 export const slots = ['A', 'B', 'C'];
 export const scenarios = [
-  { id: 'routine-contact', name: 'Routine contact', description: 'Could you coordinate using the usual communication channel and carry out your assigned role?', icon: 'sun' },
-  { id: 'primary-channel-unavailable', name: 'Primary channel unavailable', description: 'If the usual channel stopped working, could you coordinate using the agreed fallback and carry out your role?', icon: 'cloud' },
+  { id: 'routine-contact', name: 'Routine contact', description: 'Could you respond through your agreed everyday contact channel?' , icon: 'sun' },
+  { id: 'primary-channel-unavailable', name: 'Primary channel unavailable', description: 'Could you coordinate through the backup contact plan if the usual channel was unavailable?' , icon: 'cloud' },
 ];
 export class RoleClient {
   constructor(role) {
@@ -49,28 +49,27 @@ export class RoleClient {
   }
 }
 export function envelope(kind, payload) {
-  return { format: 'quorumharbor-1', kind, payload };
+  return { format: 'quorumharbor-2', kind, payload };
 }
 export async function readPacket(file, kind) {
   if (!file || file.size > 512 * 1024 || file.size === 0) throw new Error('file_size');
   let packet;
   try { packet = JSON.parse(await file.text()); } catch { throw new Error('file_json'); }
-  if (!packet || Object.keys(packet).sort().join(',') !== 'format,kind,payload' || packet.format !== 'quorumharbor-1' || packet.kind !== kind || !packet.payload || typeof packet.payload !== 'object') throw new Error('file_kind');
+  if (!packet || Object.keys(packet).sort().join(',') !== 'format,kind,payload' || packet.format !== 'quorumharbor-2' || packet.kind !== kind || !packet.payload || typeof packet.payload !== 'object') throw new Error('file_kind');
   return packet.payload;
 }
-export function validateNotice(notice, sessionId, present) {
-  if (!notice || Object.keys(notice).sort().join(',') !== 'digest,id,slot' || notice.id !== sessionId) throw new Error('wrong_notice_session');
-  if (!slots.includes(notice.slot) || typeof notice.digest !== 'string' || !/^[a-f0-9]{64}$/.test(notice.digest)) throw new Error('notice_shape');
-  if (present.has(notice.slot)) throw new Error('duplicate_notice');
-  return notice;
+export function findings(verdicts) {
+  if (!verdicts || verdicts.length!==2) return [];
+  return [verdicts[0] ? 'Agree a repeat date for the routine contact drill.' : 'Review shared contact instructions and schedule another routine practice.', verdicts[1] ? 'Keep the backup coordination plan documented and arrange a fresh rehearsal when it changes.' : 'Agree on a backup communication route and practice it as a group.'];
 }
 export function createReport(manifest, verdicts, openedAt, mode) {
   if (!Array.isArray(verdicts) || verdicts.length !== 2 || !verdicts.every(bit => bit === 0 || bit === 1)) throw new Error('invalid_verdict');
   return {
-    product: 'QuorumHarbor', version: 1, type: 'Synthetic recovery readiness rehearsal',
+    product: 'QuorumHarbor', version: 2, type: 'Synthetic recovery readiness rehearsal',
     sessionId: manifest.id, policy: '2-of-3', mode, expiresAt: new Date(manifest.expires).toISOString(), openedAt,
     scenarios: scenarios.map((scenario, i) => ({ scenario: scenario.name, outcome: verdicts[i] ? 'Policy satisfied' : 'Policy not satisfied' })),
-    limitations: ['Synthetic self-reports only; no wallet keys, recovery or transactions.', 'Experimental Primus parameters; no production security assurance.', 'Honest roles and organizer–evaluator non-collusion assumed; evaluation is not independently certified.', 'Aggregate results can reveal information through side knowledge and comparison.'],
+    recommendations: findings(verdicts),
+    limitations: ['Synthetic self-reports only; no wallet keys, recovery or transactions.', 'Experimental Primus parameters. No production security assurance.', 'Honest roles and organizer–evaluator non-collusion assumed. Registered signing keys authenticate packets, not real-world identity or truthful responses. Evaluation is not independently certified.', 'Aggregate results can reveal information through side knowledge and comparison.'],
   };
 }
 export function download(data, name, mime = 'application/json') {

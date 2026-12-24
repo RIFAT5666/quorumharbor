@@ -6,7 +6,7 @@
 
 QuorumHarbor lets three guardians independently rehearse an imaginary wallet recovery plan. A separate evaluator runs two genuine Primus BFV 2-of-3 majority circuits over encrypted answers. The organizer opens only the two policy verdicts.
 
-The two scenarios are routine contact and failure of the primary communication channel. A useful result is a group that meets the routine policy and falls short of the fallback policy, prompting the group to reconsider how it would coordinate.
+Each guardian also generates a non-extractable ECDSA P-256 signing key. The organizer registers one public key per slot using an agreed authenticated channel. The evaluator verifies the signed ciphertext digest and session binding before accepting a reply. The two scenarios are routine contact and failure of the primary communication channel. A useful result is a group that meets the routine policy and falls short of the fallback policy, prompting the group to reconsider how it would coordinate.
 
 > Synthetic self-reports only. Keep all seed phrases, wallet keys and recovery information outside QuorumHarbor. The experimental library and parameters have no production security assurance. A satisfied policy establishes only a result over the rehearsal inputs.
 
@@ -16,7 +16,7 @@ The two scenarios are routine contact and failure of the primary communication c
 
 ![Actual production desktop](evidence/production-desktop.png)
 
-Run the guided example in the Studio. It generates fresh keys, launches five independent role workers, encrypts three public synthetic fixture pairs, computes the ciphertext majority circuits, and opens two verdicts. Expected outcomes: routine policy satisfied; primary channel unavailable policy not satisfied. The fixed fixture is intentionally public; this same-tab mode demonstrates functionality, while manual mode uses independent browser sessions.
+Run the guided example in the Studio. It generates fresh encryption and signing keys, launches five independent role workers, registers three public keys, encrypts and signs three synthetic fixture pairs, computes the ciphertext majority circuits, and opens two verdicts. Expected outcomes: routine policy satisfied; primary channel unavailable policy not satisfied. The fixed fixture is intentionally public; this same-tab mode demonstrates functionality, while manual mode uses independent browser sessions.
 
 For independent browser handoffs, see [Reviewer workflow](docs/reviewer.md). For implementation details and provenance, see [Architecture](docs/architecture.md), [Security and trust](docs/security.md), and [Verification](docs/verification.md).
 
@@ -41,6 +41,7 @@ QUORUM_EVIDENCE=evidence/replay.json npm test
 cd ..
 npm run build
 npm test
+node tests/signing-test.mjs
 ```
 
 Set `QUORUM_CHROME` to your installed Chrome binary when using it instead of bundled Chromium. The product test uses installed Chrome at the standard macOS path when available or Playwright Chromium otherwise. Override the path with `QUORUM_CHROME`. Test outputs are synthetic and saved under `evidence/`. To test a deployed origin, run `QUORUM_ORIGIN=https://your-production-origin npm test`.
@@ -49,11 +50,11 @@ Set `QUORUM_CHROME` to your installed Chrome binary when using it instead of bun
 
 The organizer, guardian and evaluator WASM modules contain unmodified upstream `primus_bfv` 0.1.0 at the pinned revision [`15eb8a37d10edbfc63164f2474f2ebb0bd490917`](https://github.com/primus-labs/primus-fhe/tree/15eb8a37d10edbfc63164f2474f2ebb0bd490917). For each scenario the evaluator computes `ab + c(a+b-2ab)` using two ciphertext multiplications with relinearization. Four total ciphertext multiplications produce two encrypted verdicts. The organizer validates the decrypted constant coefficients are bits and the remaining coefficients are zero. See the portable [feasibility checkpoint](QuorumHarbor-Feasibility/README.md) for the Rust wrapper and source rebuild instructions.
 
-The release uses the verified checkpoint binaries without changing the circuit or cryptographic fixture. The product transport extends the rehearsal expiry from three minutes to 24 hours for manual handoffs, and runs the role bridge in dedicated Web Workers.
+The release uses the verified checkpoint binaries without changing the circuit or cryptographic fixture. The product transport extends the rehearsal expiry from three minutes to 24 hours for manual handoffs and runs the role bridge in dedicated Web Workers. Version 2 uses signed application envelopes. Original checkpoint `fe3d39b78d69c2fcc262b797d0a426f8396af5db` preserves the prior product workflow.
 
 ## Release evidence
 
-The supplied feasibility gate was independently replayed: 26 encrypted drills, 52/52 correct verdicts and 18/18 expected rejections. Production testing passed all 15 product workflow checks in Chrome, including the manual five-context file handoffs and Pixel 7 mobile emulation. The three production binaries matched the checkpoint byte-for-byte. View [desktop results](evidence/production-results.png), [mobile studio](evidence/production-mobile.png), and [mobile results](evidence/production-mobile-results.png).
+The supplied feasibility gate was independently replayed: 26 encrypted drills, 52/52 correct verdicts and 18/18 expected rejections. The redesigned workflow verifies signed handoffs, public-key registration, aggregate-only coordination findings and mobile navigation. The test suite includes 13 independent signing checks and 21 product checks. The three production binaries matched the checkpoint byte-for-byte. View [desktop results](evidence/production-results.png), [mobile studio](evidence/production-mobile.png), and [mobile results](evidence/production-mobile-results.png).
 
 ## Attribution
 

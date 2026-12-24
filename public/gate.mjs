@@ -97,7 +97,7 @@ const manifestValues = manifest => [
   manifest.contextHash, manifest.keyHash, manifest.relinHash,
 ];
 
-async function validateManifest(manifest) {
+export async function validateManifest(manifest) {
   requireThat(hasKeys(manifest, [
     'version', 'nonce', 'policy', 'scenarios', 'expires', 'contextHash', 'keyHash', 'relinHash', 'id',
   ]) && manifest.version === version && manifest.policy === '2-of-3'

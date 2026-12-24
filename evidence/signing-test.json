@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Three independent proof-of-possession registrations and non-extractable private keys",
+    "Correct signed notice and response binding",
+    "Stale signed response",
+    "Wrong rehearsal identifier",
+    "Changed policy context",
+    "Changed guardian slot",
+    "Changed response digest",
+    "Mismatching ciphertext response metadata",
+    "Incomplete registration roster",
+    "Unregistered signer",
+    "Registration replacement",
+    "Unauthorized replacement key signature",
+    "Altered registration proof"
+  ],
+  "api": "Web Crypto ECDSA P-256 / SHA-256",
+  "node": "v26.15.0"
+}

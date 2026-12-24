@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import { writeFile } from 'node:fs/promises';
+import { createRegistration, registerKey, signNotice, verifyNotice, verifyReply, verifyRoster } from '../public/auth.mjs';
+const manifest={id:'1'.repeat(64),policy:'2-of-3',scenarios:['routine-contact','primary-channel-unavailable'],contextHash:'2'.repeat(64),keyHash:'3'.repeat(64),relinHash:'4'.repeat(64),expires:Date.now()+60000};
+const keys=await Promise.all(['A','B','C'].map(slot=>createRegistration(manifest,slot)));
+const roster=await verifyRoster(manifest,keys.map(k=>k.registration));
+const notice=await signNotice(manifest,keys[0].registration,keys[0].privateKey,'5'.repeat(64));
+assert.equal(keys[0].privateKey.extractable,false);
+assert.deepEqual(await verifyNotice(manifest,notice,roster),notice);
+const reply={id:notice.id,slot:notice.slot,digest:notice.digest,ciphertexts:[]};
+assert.deepEqual(await verifyReply(manifest,{reply,notice},roster),reply);
+const checks=['Three independent proof-of-possession registrations and non-extractable private keys','Correct signed notice and response binding'];
+async function reject(label,promise,code){await assert.rejects(promise,{message:code});checks.push(label);}
+await reject('Stale signed response',verifyNotice({...manifest,expires:Date.now()-1},notice,roster),'expired_drill');
+await reject('Wrong rehearsal identifier',verifyNotice({...manifest,id:'0'.repeat(64)},notice,roster),'signed_session');
+await reject('Changed policy context',verifyNotice({...manifest,contextHash:'6'.repeat(64)},notice,roster),'signature_invalid');
+await reject('Changed guardian slot',verifyNotice(manifest,{...notice,slot:'B'},roster),'signature_invalid');
+await reject('Changed response digest',verifyNotice(manifest,{...notice,digest:'0'.repeat(64)},roster),'signature_invalid');
+await reject('Mismatching ciphertext response metadata',verifyReply(manifest,{reply:{...reply,digest:'0'.repeat(64)},notice},roster),'signature_binding');
+await reject('Incomplete registration roster',verifyRoster(manifest,[keys[0].registration]),'registration_incomplete');
+await reject('Unregistered signer',verifyNotice(manifest,notice,new Map()),'registration_missing');
+const replacement=await createRegistration(manifest,'A');
+await reject('Registration replacement',registerKey(manifest,replacement.registration,roster),'registration_duplicate');
+const replacementNotice=await signNotice(manifest,replacement.registration,replacement.privateKey,notice.digest);
+await reject('Unauthorized replacement key signature',verifyNotice(manifest,replacementNotice,roster),'signature_invalid');
+await reject('Altered registration proof',registerKey({...manifest,contextHash:'7'.repeat(64)},keys[0].registration,new Map()),'registration_proof');
+await writeFile('evidence/signing-test.json',JSON.stringify({status:'PASS',checks,api:'Web Crypto ECDSA P-256 / SHA-256',node:process.version},null,2)+'\n');
+console.log(`${checks.length}/${checks.length} signing checks passed.`);
