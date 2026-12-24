@@ -1,4 +1,5 @@
 {
+  "version": 2,
   "status": "PASS",
   "production_origin": "https://quorumharbor.vercel.app",
   "production_wasm": {
@@ -18,6 +19,7 @@
       "matches_checkpoint_and_live": true
     }
   },
+  "live_assets_verified": 16,
   "consecutive_static_build_manifest_match": true,
-  "final_build_manifest_sha256": "74689d56ca6d02e0504942e6ad484ef2b83abd329ab1b4945c3f40a56fd7cba0"
+  "final_build_manifest_sha256": "70c8129775245910c675b4605271b183b33fb8ae0b7f87f9f3eb3d1a05cd9f2b"
 }

@@ -54,7 +54,7 @@ The release uses the verified checkpoint binaries without changing the circuit o
 
 ## Release evidence
 
-The supplied feasibility gate was independently replayed: 26 encrypted drills, 52/52 correct verdicts and 18/18 expected rejections. The redesigned workflow verifies signed handoffs, public-key registration, aggregate-only coordination findings and mobile navigation. The test suite includes 13 independent signing checks and 21 product checks. The three production binaries matched the checkpoint byte-for-byte. View [desktop results](evidence/production-results.png), [mobile studio](evidence/production-mobile.png), and [mobile results](evidence/production-mobile-results.png).
+The supplied feasibility gate was independently replayed: 26 encrypted drills, 52/52 correct verdicts and 18/18 expected rejections. The redesigned workflow verifies signed handoffs, public-key registration, aggregate-only coordination findings and mobile navigation. The test suite passed 13/13 independent signing checks and 21/21 live product checks. The three production binaries matched the checkpoint byte-for-byte. View [desktop results](evidence/production-results.png), [mobile studio](evidence/production-mobile.png), and [mobile results](evidence/production-mobile-results.png).
 
 ## Attribution
 
