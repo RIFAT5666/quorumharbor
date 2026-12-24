@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "production_origin": "https://quorumharbor.vercel.app",
+  "production_wasm": {
+    "organizer": {
+      "bytes": 218911,
+      "sha256": "15c10fd2884265a59bc33e984ce388fa28ccf44d35a1f6feeb10be210aa3f224",
+      "matches_checkpoint_and_live": true
+    },
+    "guardian": {
+      "bytes": 200213,
+      "sha256": "54a1f799577f2fa80364095083f96ab9abf30a44e807dc545bb029df7c4d293b",
+      "matches_checkpoint_and_live": true
+    },
+    "evaluator": {
+      "bytes": 328365,
+      "sha256": "847009b4540b1cbeafaa737e91f88003ea5fbfa42108648ff91219c072c572e1",
+      "matches_checkpoint_and_live": true
+    }
+  },
+  "consecutive_static_build_manifest_match": true,
+  "final_build_manifest_sha256": "74689d56ca6d02e0504942e6ad484ef2b83abd329ab1b4945c3f40a56fd7cba0"
+}

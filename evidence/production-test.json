@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Animated introduction skip",
+    "Introduction replay",
+    "Keyboard skip link navigates to main content",
+    "Interactive network role details",
+    "Malformed JSON and oversized file rejected",
+    "Separate evaluator rejects incomplete UI cohort",
+    "Incompatible session notice rejected",
+    "Duplicate ciphertext and digest notice rejected",
+    "Three independently isolated guardian browser contexts; real encrypted files and separate digest notices",
+    "Invalid result rejected before decryption",
+    "Stale result rejected before opening",
+    "Mixed threshold verdicts through manual browser workflow",
+    "Minimized export and six actual milestones",
+    "Guided example performs real operations; comparison has two distinct sessions",
+    "Mobile emulation and reduced-motion guided workflow without horizontal overflow"
+  ],
+  "errors": [],
+  "browser": "159.0.8154.113",
+  "origin": "https://quorumharbor.vercel.app"
+}
