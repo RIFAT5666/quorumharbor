@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "preserved_application_release": "10f9cb7d973e668c7b7f64f1153d5d3832d2f9d0",
+  "production_origin": "https://quorumharbor.vercel.app",
+  "production_workflow_checks": 21,
+  "production_workflow_status": "PASS",
+  "prior_signing_checks": 13,
+  "prior_bfv_verdicts": 52,
+  "prior_gate_rejections": 18,
+  "deployed_wasm_matches_checkpoint": {
+    "organizer": "15c10fd2884265a59bc33e984ce388fa28ccf44d35a1f6feeb10be210aa3f224",
+    "guardian": "54a1f799577f2fa80364095083f96ab9abf30a44e807dc545bb029df7c4d293b",
+    "evaluator": "847009b4540b1cbeafaa737e91f88003ea5fbfa42108648ff91219c072c572e1"
+  },
+  "live_static_manifest_matches": true,
+  "role_surface_checks": [
+    "desktop organizer",
+    "desktop guardian",
+    "desktop evaluator",
+    "mobile organizer",
+    "mobile guardian",
+    "mobile evaluator"
+  ],
+  "material_app_defects_found": false,
+  "documentation_review": [
+    "case outcomes and architecture flow",
+    "three PDF pages visually inspected",
+    "six link annotations and five unique target URLs verified",
+    "security, synthetic disclosures and contribution attribution reviewed"
+  ],
+  "limitations": [
+    "Experimental FHE parameters and trusted registration/evaluator assumptions",
+    "Physical mobile hardware and other browser engines not tested",
+    "Formal Builder eligibility unconfirmed"
+  ]
+}
