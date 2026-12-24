@@ -1,0 +1,1087 @@
+{
+  "status": "PASS",
+  "source": "15eb8a37d10edbfc63164f2474f2ebb0bd490917",
+  "executedAt": "2026-12-24T00:48:55.314Z",
+  "platform": {
+    "os": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M4",
+    "node": "v24.24.0",
+    "playwright": "1.62.1",
+    "chromium": "159.0.8154.113"
+  },
+  "wasm": {
+    "organizer": {
+      "bytes": 218911,
+      "sha256": "15c10fd2884265a59bc33e984ce388fa28ccf44d35a1f6feeb10be210aa3f224"
+    },
+    "guardian": {
+      "bytes": 200213,
+      "sha256": "54a1f799577f2fa80364095083f96ab9abf30a44e807dc545bb029df7c4d293b"
+    },
+    "evaluator": {
+      "bytes": 328365,
+      "sha256": "847009b4540b1cbeafaa737e91f88003ea5fbfa42108648ff91219c072c572e1"
+    }
+  },
+  "cases": [
+    {
+      "name": "sweep-1-000",
+      "mode": "standard",
+      "scenarioVectors": [
+        "000",
+        "111"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "acacb517b6836cac42a9f9df5906f9d9564304953433e61df6e68fd8f6495861",
+      "publicKeyFingerprint": "f462da6f09b34408f02af153320452ff62631c0922200cdf884e8163aae4370b",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.7999999970197678,
+          2.7999999970197678,
+          2.7000000029802322
+        ],
+        "evaluate": 2.3000000044703484,
+        "open": 0.6000000014901161,
+        "drillHarness": 411.89
+      }
+    },
+    {
+      "name": "sweep-1-001",
+      "mode": "standard",
+      "scenarioVectors": [
+        "001",
+        "110"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "458a705d8dbc2c89c623255305078e79dac5b6394ce9cf3f67ea50955a2c8829",
+      "publicKeyFingerprint": "39ad356d5195a530c9dde2aaf441e52cce24d6f3998207f98d49638609197abd",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.8000000044703484,
+          2.7000000029802322,
+          2.7999999970197678
+        ],
+        "evaluate": 2.5,
+        "open": 0.6999999955296516,
+        "drillHarness": 407.17
+      }
+    },
+    {
+      "name": "sweep-1-010",
+      "mode": "standard",
+      "scenarioVectors": [
+        "010",
+        "101"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "f9ed75b050308c835b02639ec303ee9c54b64329271d233ad923aebcb427bddf",
+      "publicKeyFingerprint": "bc6e0968d35ac9af209fd6defe1a2abd0c3a9f527b6034d8a39709eacd660337",
+      "milliseconds": {
+        "setup": 2.8000000044703484,
+        "guardianSeals": [
+          2.899999998509884,
+          2.8000000044703484,
+          2.8000000044703484
+        ],
+        "evaluate": 2.1999999955296516,
+        "open": 0.6000000014901161,
+        "drillHarness": 400.43
+      }
+    },
+    {
+      "name": "sweep-1-011",
+      "mode": "standard",
+      "scenarioVectors": [
+        "011",
+        "100"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "a873768d9f0d0276696f40403f1d9665ad36838832ac37aa994c05d3463fd8df",
+      "publicKeyFingerprint": "4750908e2cc912989c3c6b7e3464431d440d665e31bbec019996f89dc3771898",
+      "milliseconds": {
+        "setup": 2.8000000044703484,
+        "guardianSeals": [
+          2.899999998509884,
+          2.7999999970197678,
+          2.899999998509884
+        ],
+        "evaluate": 2.1999999955296516,
+        "open": 0.7000000029802322,
+        "drillHarness": 413.53
+      }
+    },
+    {
+      "name": "sweep-1-100",
+      "mode": "standard",
+      "scenarioVectors": [
+        "100",
+        "011"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "df4ca7df7ab8d5314c3ce3bbf58b23f860ccc60ee78d4f5cb875d45fc4d02d6c",
+      "publicKeyFingerprint": "13621287cc974834789bd45e61dc112ec2dd33e6f3822b189caba08ad83a111f",
+      "milliseconds": {
+        "setup": 2.8000000044703484,
+        "guardianSeals": [
+          2.899999998509884,
+          2.8000000044703484,
+          2.7999999970197678
+        ],
+        "evaluate": 2.2000000029802322,
+        "open": 0.5,
+        "drillHarness": 410.95
+      }
+    },
+    {
+      "name": "sweep-1-101",
+      "mode": "standard",
+      "scenarioVectors": [
+        "101",
+        "010"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "d56292b8e82d442152543b3ff0c710a3ac2bd951850449a358131b20bb6ab025",
+      "publicKeyFingerprint": "af2ec743155561bdf9b90089e4ceeeb6b2cc1a6f19bc2d1ea0de36cc49e5a5de",
+      "milliseconds": {
+        "setup": 2.7999999970197678,
+        "guardianSeals": [
+          2.8000000044703484,
+          2.899999998509884,
+          2.7999999970197678
+        ],
+        "evaluate": 2.3000000044703484,
+        "open": 0.6999999955296516,
+        "drillHarness": 404.55
+      }
+    },
+    {
+      "name": "sweep-1-110",
+      "mode": "standard",
+      "scenarioVectors": [
+        "110",
+        "001"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "087a7b3808bedb7321d84bbbc31471fe21cdec347bfe873e17dbe35a66faa800",
+      "publicKeyFingerprint": "84a162e6fe494a118ec448b5596739362dc8e90df00d214f00c24a8d12532bdb",
+      "milliseconds": {
+        "setup": 2.7999999970197678,
+        "guardianSeals": [
+          2.899999998509884,
+          2.7999999970197678,
+          2.7999999970197678
+        ],
+        "evaluate": 2.3000000044703484,
+        "open": 0.6999999955296516,
+        "drillHarness": 413
+      }
+    },
+    {
+      "name": "sweep-1-111",
+      "mode": "standard",
+      "scenarioVectors": [
+        "111",
+        "000"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "39fe92148857bffd1914a7a4593db90c28f1ddeadf6874c786d1ec63cec4602e",
+      "publicKeyFingerprint": "045a81cc7648d9ffc354c5b23fb8f0443b580a593f5cec0aec81c905b13867f4",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.7999999970197678,
+          2.7999999970197678,
+          2.7999999970197678
+        ],
+        "evaluate": 2.2000000029802322,
+        "open": 0.7000000029802322,
+        "drillHarness": 421.42
+      }
+    },
+    {
+      "name": "sweep-2-000",
+      "mode": "standard",
+      "scenarioVectors": [
+        "000",
+        "001"
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "observed": [
+        0,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "6c60ea8cbc3427049defcba89e83f861b485c8814889b374b942f301091904e0",
+      "publicKeyFingerprint": "840d033714630ccf3a6ad179683912206f7dd70d646e9e2d20b7b2a81daff6ad",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.7999999970197678,
+          2.7999999970197678,
+          2.7000000029802322
+        ],
+        "evaluate": 2.600000001490116,
+        "open": 0.6999999955296516,
+        "drillHarness": 424.14
+      }
+    },
+    {
+      "name": "sweep-2-001",
+      "mode": "standard",
+      "scenarioVectors": [
+        "001",
+        "010"
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "observed": [
+        0,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "b27eb8355ce2f8ec49e6e6554eb4bfa81ddeafe341afa33c93985eb9686f2b02",
+      "publicKeyFingerprint": "82946eb5f27c1fc88da62ea16b545b8648079ae335295e10d2abae20878d9758",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.7999999970197678,
+          2.6999999955296516,
+          2.7999999970197678
+        ],
+        "evaluate": 2.3000000044703484,
+        "open": 0.6000000014901161,
+        "drillHarness": 408.12
+      }
+    },
+    {
+      "name": "sweep-2-010",
+      "mode": "standard",
+      "scenarioVectors": [
+        "010",
+        "011"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "24a6e6c3658c12327e302d57e9f5ba275ad89d25b28002b80362e9850e86fea9",
+      "publicKeyFingerprint": "5a2fa59390e086e1dbfc0baefa68389fd97380c960e8cab590611cfffcb52a08",
+      "milliseconds": {
+        "setup": 2.7999999970197678,
+        "guardianSeals": [
+          2.9000000059604645,
+          2.7000000029802322,
+          2.899999998509884
+        ],
+        "evaluate": 2.2000000029802322,
+        "open": 0.7999999970197678,
+        "drillHarness": 416.97
+      }
+    },
+    {
+      "name": "sweep-2-011",
+      "mode": "standard",
+      "scenarioVectors": [
+        "011",
+        "100"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "a3774badd20812e1c6853b75bfa97850b7f52cc42c038b2170bd50a1f92ff59a",
+      "publicKeyFingerprint": "159ab66f32b508cb5eb2f0ef75cc3afb65062922d24b41a452e30242fb349c38",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.7999999970197678,
+          2.6999999955296516,
+          2.7999999970197678
+        ],
+        "evaluate": 2.3000000044703484,
+        "open": 0.6999999955296516,
+        "drillHarness": 409.35
+      }
+    },
+    {
+      "name": "sweep-2-100",
+      "mode": "standard",
+      "scenarioVectors": [
+        "100",
+        "101"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "31f615dbae984cb7cd1e9ced0d1519c499f61bee9546110c55b9709703797481",
+      "publicKeyFingerprint": "63286ca238e2ba2027a3e204804e9298a9aeb9f434b08fdd3fed84a03a430f13",
+      "milliseconds": {
+        "setup": 3,
+        "guardianSeals": [
+          2.8000000044703484,
+          2.899999998509884,
+          2.6999999955296516
+        ],
+        "evaluate": 2.899999998509884,
+        "open": 0.7000000029802322,
+        "drillHarness": 406.72
+      }
+    },
+    {
+      "name": "sweep-2-101",
+      "mode": "standard",
+      "scenarioVectors": [
+        "101",
+        "110"
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "observed": [
+        1,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "2383da9a3d274ee305cb6a76b4b218d11d6b23de0f61938833791303a89a6040",
+      "publicKeyFingerprint": "9228c13d242f0e51f90bbfc5aae1681183fd8a10958724ebccf919b2ebb6fa33",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.899999998509884,
+          2.7999999970197678,
+          2.7999999970197678
+        ],
+        "evaluate": 2.2999999970197678,
+        "open": 0.6000000014901161,
+        "drillHarness": 407.11
+      }
+    },
+    {
+      "name": "sweep-2-110",
+      "mode": "standard",
+      "scenarioVectors": [
+        "110",
+        "111"
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "observed": [
+        1,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "7804022dffb75ab45588dea3bc6611b0a4ada6c0d4cee87ef1ca42955718ce30",
+      "publicKeyFingerprint": "010d776519e4acec5eee882586f15a48dd80dd478fe582473985e1b603101812",
+      "milliseconds": {
+        "setup": 2.7999999970197678,
+        "guardianSeals": [
+          2.899999998509884,
+          2.899999998509884,
+          2.7999999970197678
+        ],
+        "evaluate": 2.2000000029802322,
+        "open": 0.5,
+        "drillHarness": 412.62
+      }
+    },
+    {
+      "name": "sweep-2-111",
+      "mode": "standard",
+      "scenarioVectors": [
+        "111",
+        "000"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "4d108eb76d2b98c5d4f2a156aba19f97320dc6362080b5198ccd29a96e1a359b",
+      "publicKeyFingerprint": "4266d988049420ec90e316315ae8907e41f9e5a46f4f0a36c57bcab884ce2f2e",
+      "milliseconds": {
+        "setup": 3.2000000029802322,
+        "guardianSeals": [
+          3,
+          3,
+          3
+        ],
+        "evaluate": 2.399999998509884,
+        "open": 0.6000000014901161,
+        "drillHarness": 434.97
+      }
+    },
+    {
+      "name": "sweep-3-000",
+      "mode": "standard",
+      "scenarioVectors": [
+        "000",
+        "010"
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "observed": [
+        0,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "a62f012bd3696a11721b8f5b3ee1b02459bee8ca3921942a9e7c36253dc8a557",
+      "publicKeyFingerprint": "e6802090a103a130779021d05ff13c6396638295ffeb81755423466762b0a332",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.7999999970197678,
+          2.7999999970197678,
+          2.899999998509884
+        ],
+        "evaluate": 2.3000000044703484,
+        "open": 0.5999999940395355,
+        "drillHarness": 424.33
+      }
+    },
+    {
+      "name": "sweep-3-001",
+      "mode": "standard",
+      "scenarioVectors": [
+        "001",
+        "011"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "8a96839a0c5ee33631e463750a356681d61e6e6906129b9946bbb1db679d527f",
+      "publicKeyFingerprint": "592b759c0176e07d9e06994a67c970f0f6331246114085d580a04bac0a95051f",
+      "milliseconds": {
+        "setup": 3.2000000029802322,
+        "guardianSeals": [
+          3.399999998509884,
+          3.2000000029802322,
+          3.2999999970197678
+        ],
+        "evaluate": 2.399999998509884,
+        "open": 0.7000000029802322,
+        "drillHarness": 423.26
+      }
+    },
+    {
+      "name": "sweep-3-010",
+      "mode": "standard",
+      "scenarioVectors": [
+        "010",
+        "100"
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "observed": [
+        0,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "38bb34c054887b4940d2d43031de74809054d3a2dfca34fe7d877687adf2c5d6",
+      "publicKeyFingerprint": "2d6e24cb2167e670536bf4d8674e75f0a166f84b2f387e55516aefeda2311731",
+      "milliseconds": {
+        "setup": 2.899999998509884,
+        "guardianSeals": [
+          2.899999998509884,
+          2.899999998509884,
+          2.7999999970197678
+        ],
+        "evaluate": 2.2999999970197678,
+        "open": 0.7000000029802322,
+        "drillHarness": 434.81
+      }
+    },
+    {
+      "name": "sweep-3-011",
+      "mode": "standard",
+      "scenarioVectors": [
+        "011",
+        "101"
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "observed": [
+        1,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "c72c1fdaa158291ece690789afd6138b08e23bd1a5b394f476611c3e707a5c13",
+      "publicKeyFingerprint": "bd87622d12bca0c3ba05f5926657d1f4ea4ad1f3ddf834f4a5b6e88162f613f7",
+      "milliseconds": {
+        "setup": 3.100000001490116,
+        "guardianSeals": [
+          3,
+          2.6999999955296516,
+          2.7999999970197678
+        ],
+        "evaluate": 2.5,
+        "open": 0.6000000014901161,
+        "drillHarness": 419.4
+      }
+    },
+    {
+      "name": "sweep-3-100",
+      "mode": "standard",
+      "scenarioVectors": [
+        "100",
+        "110"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "13f8765c5e2455f456f8532e57ffb1f070cf1d5a078781a73e6907237bd6d943",
+      "publicKeyFingerprint": "3252da99e1d1548ac4a6b6da5e54b4e6c243982fea1a83f09a9985cd16d90a9a",
+      "milliseconds": {
+        "setup": 3.2000000029802322,
+        "guardianSeals": [
+          2.8000000044703484,
+          2.899999998509884,
+          2.6999999955296516
+        ],
+        "evaluate": 2.7000000029802322,
+        "open": 0.6999999955296516,
+        "drillHarness": 430.33
+      }
+    },
+    {
+      "name": "sweep-3-101",
+      "mode": "standard",
+      "scenarioVectors": [
+        "101",
+        "111"
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "observed": [
+        1,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "653670f02aab02a31862303778aa7a0d36edd269a0a45b06bd42917f96514e9d",
+      "publicKeyFingerprint": "62af86c1c4d6a20a57cebaa298b451599ec4eb965a2ae51073f19cf2983aa79a",
+      "milliseconds": {
+        "setup": 3,
+        "guardianSeals": [
+          2.7999999970197678,
+          2.899999998509884,
+          2.899999998509884
+        ],
+        "evaluate": 2.1999999955296516,
+        "open": 0.7999999970197678,
+        "drillHarness": 433.66
+      }
+    },
+    {
+      "name": "sweep-3-110",
+      "mode": "standard",
+      "scenarioVectors": [
+        "110",
+        "000"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "162c63a6cf47ad0e05d77bad10a68cbdc21bfc054ed5a31574124a9c329cf733",
+      "publicKeyFingerprint": "e4dc7bf9be77b077800f9675995a98b3d0f08c6cd5ee67862af5a2bc5a095aa2",
+      "milliseconds": {
+        "setup": 2.9000000059604645,
+        "guardianSeals": [
+          2.7000000029802322,
+          2.899999998509884,
+          3
+        ],
+        "evaluate": 2.399999998509884,
+        "open": 0.6999999955296516,
+        "drillHarness": 426.34
+      }
+    },
+    {
+      "name": "sweep-3-111",
+      "mode": "standard",
+      "scenarioVectors": [
+        "111",
+        "001"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "8f1ab0849671deaf562fa9a8e8a33976dc4a4e8c90f347af01c2f1b1f1e3e119",
+      "publicKeyFingerprint": "2d3e1d6cec077b9bc90a3319e151a1ed74114e101d141f138765670655a4784b",
+      "milliseconds": {
+        "setup": 3,
+        "guardianSeals": [
+          2.6999999955296516,
+          2.7000000029802322,
+          2.8000000044703484
+        ],
+        "evaluate": 2.5,
+        "open": 0.6000000014901161,
+        "drillHarness": 417.64
+      }
+    },
+    {
+      "name": "malformed-and-stale",
+      "mode": "negative",
+      "scenarioVectors": [
+        "110",
+        "100"
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "observed": [
+        1,
+        0
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "88c6af00d6b73c164cae6dc0da5f78d7d5846b87511c6c2cf4fbd37a323f879b",
+      "publicKeyFingerprint": "a157db112a141041b156d8fba24c80af5a64387cf09acfbf1807b99487facb5c",
+      "milliseconds": {
+        "setup": 3.3000000044703484,
+        "guardianSeals": [
+          3,
+          3.1999999955296516,
+          3.399999998509884
+        ],
+        "evaluate": 2.5,
+        "open": 1,
+        "drillHarness": 591.34
+      }
+    },
+    {
+      "name": "mobile-emulation",
+      "mode": "mobile",
+      "scenarioVectors": [
+        "010",
+        "101"
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "observed": [
+        0,
+        1
+      ],
+      "resultCiphertexts": 2,
+      "resultCiphertextBytes": [
+        1224,
+        1224
+      ],
+      "distinctRoleSessions": 5,
+      "session": "d8f54f4cf8646a20288ed8240aece52973f9c8e6529a12162a75f52685adb9e3",
+      "publicKeyFingerprint": "9548ca9a7dac3ea51887b1cb8025fe8beee95533d1d6cc9f9e7ec7af642727eb",
+      "milliseconds": {
+        "setup": 3.2000000029802322,
+        "guardianSeals": [
+          3.8000000044703484,
+          3.7000000029802322,
+          3.7999999970197678
+        ],
+        "evaluate": 2.600000001490116,
+        "open": 0.6999999955296516,
+        "drillHarness": 434.09
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "label": "Different organizer public key substituted",
+      "code": "guardian_key_binding"
+    },
+    {
+      "label": "Different relinearization key substituted",
+      "code": "evaluator_key_binding"
+    },
+    {
+      "label": "Out-of-domain guardian input",
+      "code": "guardian_input"
+    },
+    {
+      "label": "Guardian reply encrypted in another key session",
+      "code": "wrong_reply_session"
+    },
+    {
+      "label": "Unexpected cleartext field",
+      "code": "packet_shape"
+    },
+    {
+      "label": "Base64 encoding invalid",
+      "code": "packet_encoding"
+    },
+    {
+      "label": "Reply digest mismatches ciphertext",
+      "code": "reply_digest"
+    },
+    {
+      "label": "Truncated binary passes envelope digest but fails Primus import",
+      "code": "invalid_ciphertext"
+    },
+    {
+      "label": "Second ciphertext for an occupied slot",
+      "code": "duplicate_or_closed"
+    },
+    {
+      "label": "Evaluation with two guardians missing",
+      "code": "incomplete_cohort"
+    },
+    {
+      "label": "Evaluation with one guardian missing",
+      "code": "incomplete_cohort"
+    },
+    {
+      "label": "Result presented to a different secret-key session",
+      "code": "wrong_result_session"
+    },
+    {
+      "label": "Result references a different accepted cohort snapshot",
+      "code": "wrong_cohort"
+    },
+    {
+      "label": "Result digest is inconsistent",
+      "code": "result_digest"
+    },
+    {
+      "label": "Expired result refused before decryption",
+      "code": "expired_drill"
+    },
+    {
+      "label": "A result cannot be opened a second time",
+      "code": "already_opened"
+    },
+    {
+      "label": "Evaluation cannot publish twice in one drill",
+      "code": "evaluator_closed"
+    },
+    {
+      "label": "New ciphertext submitted after evaluation",
+      "code": "evaluator_closed"
+    }
+  ],
+  "roleEvidence": {
+    "evaluator": {
+      "exports": [
+        "__getrandom_v03_custom",
+        "check_answers",
+        "evaluate_quorums",
+        "memory",
+        "output_pointer",
+        "output_size",
+        "reserve"
+      ],
+      "secureContext": true
+    },
+    "organizer": {
+      "exports": [
+        "__getrandom_v03_custom",
+        "memory",
+        "open_verdicts",
+        "output_pointer",
+        "output_size",
+        "reserve",
+        "start_drill"
+      ],
+      "secureContext": true
+    },
+    "guardian": {
+      "exports": [
+        "__getrandom_v03_custom",
+        "encrypt_answers",
+        "memory",
+        "output_pointer",
+        "output_size",
+        "reserve"
+      ],
+      "secureContext": true
+    }
+  },
+  "network": [
+    "GET loopback/?role=organizer",
+    "GET loopback/?role=evaluator",
+    "GET loopback/?role=guardian",
+    "GET loopback/gate.mjs",
+    "GET loopback/wasm/organizer.wasm",
+    "GET loopback/wasm/evaluator.wasm",
+    "GET loopback/wasm/guardian.wasm"
+  ],
+  "runtimeMilliseconds": {
+    "browserSuite": 11784.15,
+    "setup": {
+      "min": 2.8,
+      "median": 2.9,
+      "max": 3.3
+    },
+    "guardianSeal": {
+      "min": 2.7,
+      "median": 2.8,
+      "max": 3.8
+    },
+    "evaluateTwoScenarios": {
+      "min": 2.2,
+      "median": 2.3,
+      "max": 2.9
+    },
+    "openTwoVerdicts": {
+      "min": 0.5,
+      "median": 0.7,
+      "max": 1
+    },
+    "drillHarness": {
+      "min": 400.43,
+      "median": 417.31,
+      "max": 591.34
+    }
+  }
+}

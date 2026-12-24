@@ -1,0 +1,27 @@
+[package]
+name = "quorumharbor-gate"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+organizer = []
+guardian = []
+evaluator = []
+
+[dependencies]
+primus_bfv = { path = "upstream/crates/primus_bfv" }
+primus_decompose = { path = "upstream/crates/primus_decompose" }
+primus_glwe_rns = { path = "upstream/crates/primus_glwe_rns" }
+primus_modulus = { path = "upstream/crates/primus_modulus" }
+primus_shape = { path = "upstream/crates/primus_shape" }
+rand = "0.10.3"
+getrandom = "0.4.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true

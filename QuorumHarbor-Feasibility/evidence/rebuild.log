@@ -1,0 +1,67 @@
+rustc 1.100.1 (20ddd0171 2026-11-25)
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling cfg-if v1.0.5
+   Compiling autocfg v1.5.2
+   Compiling rand_core v0.10.1
+   Compiling getrandom v0.4.4
+   Compiling thiserror v2.0.21
+   Compiling zeroize v1.9.2
+   Compiling primus_gcd v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_gcd)
+   Compiling bytemuck v1.25.2
+   Compiling either v1.19.0
+   Compiling chacha20 v0.10.2
+   Compiling crossbeam-utils v0.8.23
+   Compiling pastey v0.2.3
+   Compiling typenum v1.20.1
+   Compiling itertools v0.15.0
+   Compiling crossbeam-epoch v0.9.21
+   Compiling num-traits v0.2.19
+   Compiling crossbeam-deque v0.8.8
+   Compiling rand v0.10.5
+   Compiling rayon-core v1.13.0
+   Compiling const-oid v0.10.3
+   Compiling num-modular v0.6.5
+   Compiling dashu-int v0.6.4
+   Compiling static_assertions v1.1.0
+   Compiling hybrid-array v0.4.16
+   Compiling syn v2.0.119
+   Compiling syn v3.0.10
+   Compiling num-order v1.2.0
+   Compiling dashu-base v0.6.2
+   Compiling num-complex v0.4.6
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.3
+   Compiling rayon v1.12.0
+   Compiling digest v0.11.3
+   Compiling sha2 v0.11.3
+   Compiling thiserror-impl v2.0.21
+   Compiling equator-macro v0.4.2
+   Compiling equator v0.4.2
+   Compiling primus_shape v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_shape)
+   Compiling aligned-vec v0.6.4
+   Compiling primus_data v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_data)
+   Compiling primus_integer v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_integer)
+   Compiling primus_reduce v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_reduce)
+   Compiling primus_factor v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_factor)
+   Compiling primus_decompose v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_decompose)
+   Compiling primus_distr v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_distr)
+   Compiling primus_modulus v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_modulus)
+   Compiling primus_rns v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_rns)
+   Compiling primus_poly v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_poly)
+   Compiling primus_ntt v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_ntt)
+   Compiling primus_lattice v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_lattice)
+   Compiling primus_encoding v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_encoding)
+   Compiling primus_lwe v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_lwe)
+   Compiling primus_glwe v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_glwe)
+   Compiling primus_glwe_rns v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_glwe_rns)
+   Compiling primus_bfv v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility/upstream/crates/primus_bfv)
+   Compiling quorumharbor-gate v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility)
+    Finished `release` profile [optimized] target(s) in 7.84s
+   Compiling quorumharbor-gate v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility)
+    Finished `release` profile [optimized] target(s) in 1.34s
+   Compiling quorumharbor-gate v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK/archive-replay/QuorumHarbor-Feasibility)
+    Finished `release` profile [optimized] target(s) in 1.54s
+./build.sh --offline  25.55s user 3.02s system 262% cpu 10.893 total

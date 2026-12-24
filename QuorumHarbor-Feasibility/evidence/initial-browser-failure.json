@@ -1,0 +1,79 @@
+{
+  "status": "FAIL",
+  "source": "15eb8a37d10edbfc63164f2474f2ebb0bd490917",
+  "executedAt": "2026-12-24T00:48:02.900Z",
+  "platform": {
+    "os": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M4",
+    "node": "v24.24.0",
+    "playwright": "1.62.1",
+    "chromium": "159.0.8154.113"
+  },
+  "wasm": {
+    "organizer": {
+      "bytes": 218911,
+      "sha256": "c1c6357d62b4cce7a3e92565694785c5bc5b444e3c731dc9fe0d046532f949f7"
+    },
+    "guardian": {
+      "bytes": 200213,
+      "sha256": "6b6bd0d8f582310a7fb2f43c407c00af8bafaa2f9e96bee978826c3186ebaf80"
+    },
+    "evaluator": {
+      "bytes": 328365,
+      "sha256": "9ac335dab22cef6e789952d8fa3d9ef23ba7a1df048cf5bac4ffa512f80584af"
+    }
+  },
+  "cases": [],
+  "rejections": [],
+  "roleEvidence": {
+    "evaluator": {
+      "exports": [
+        "__getrandom_v03_custom",
+        "check_answers",
+        "evaluate_quorums",
+        "memory",
+        "output_pointer",
+        "output_size",
+        "reserve"
+      ],
+      "secureContext": true
+    },
+    "organizer": {
+      "exports": [
+        "__getrandom_v03_custom",
+        "memory",
+        "open_verdicts",
+        "output_pointer",
+        "output_size",
+        "reserve",
+        "start_drill"
+      ],
+      "secureContext": true
+    },
+    "guardian": {
+      "exports": [
+        "__getrandom_v03_custom",
+        "encrypt_answers",
+        "memory",
+        "output_pointer",
+        "output_size",
+        "reserve"
+      ],
+      "secureContext": true
+    }
+  },
+  "network": [
+    "GET loopback/?role=organizer",
+    "GET loopback/?role=evaluator",
+    "GET loopback/?role=guardian",
+    "GET loopback/gate.mjs",
+    "GET loopback/wasm/organizer.wasm",
+    "GET loopback/wasm/evaluator.wasm",
+    "GET loopback/wasm/guardian.wasm"
+  ],
+  "runtimeMilliseconds": {
+    "browserSuite": 795.52
+  },
+  "error": "page.evaluate: Error: wasm_rejected\n    at requireThat (http://127.0.0.1:62293/gate.mjs:9:25)\n    at invoke (http://127.0.0.1:62293/gate.mjs:91:3)\n    at Object.seal (http://127.0.0.1:62293/gate.mjs:182:28)\n    at async <anonymous>:337:30"
+}

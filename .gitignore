@@ -1,0 +1,12 @@
+node_modules/
+QuorumHarbor-Feasibility/upstream/
+QuorumHarbor-Feasibility/target/
+.DS_Store
+.vercel/
+*.local
+/QuorumHarbor Feasibility Checkpoint.tar.gz
+/Primus Builder Discovery Report.md
+/QuorumHarbor Feasibility Report.md
+
+/dist/
+QuorumHarbor-Feasibility/Feasibility-Report.md

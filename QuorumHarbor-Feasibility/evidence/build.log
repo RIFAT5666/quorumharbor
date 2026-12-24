@@ -1,0 +1,9 @@
+rustc 1.100.1 (20ddd0171 2026-11-25)
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+   Compiling quorumharbor-gate v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK)
+    Finished `release` profile [optimized] target(s) in 1.52s
+   Compiling quorumharbor-gate v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK)
+    Finished `release` profile [optimized] target(s) in 0.97s
+   Compiling quorumharbor-gate v0.1.0 (/private/tmp/quorumharbor-gate.dVvJCK)
+    Finished `release` profile [optimized] target(s) in 1.50s
+./build.sh --offline  3.83s user 0.25s system 101% cpu 4.041 total
